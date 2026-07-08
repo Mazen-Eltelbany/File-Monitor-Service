@@ -1,0 +1,8 @@
+D:\Projects\FileMonitoringWindowsService\bin\Debug\FileMonitoringWindowsService.exe.config
+D:\Projects\FileMonitoringWindowsService\bin\Debug\FileMonitoringWindowsService.exe
+D:\Projects\FileMonitoringWindowsService\bin\Debug\FileMonitoringWindowsService.pdb
+D:\Projects\FileMonitoringWindowsService\obj\Debug\FileMonitoringWindowsService.csproj.AssemblyReference.cache
+D:\Projects\FileMonitoringWindowsService\obj\Debug\FileMonitoringWindowsService.csproj.CoreCompileInputs.cache
+D:\Projects\FileMonitoringWindowsService\obj\Debug\FileMonitoringWindowsService.exe
+D:\Projects\FileMonitoringWindowsService\obj\Debug\FileMonitoringWindowsService.pdb
+D:\Projects\FileMonitoringWindowsService\obj\Debug\FileMonitoringWindowsService.exe.config
